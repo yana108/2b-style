@@ -16,7 +16,7 @@ git clone https://github.com/yana108/2b-style-public.git ~/.agents/skills/2b-sty
 
 ## 使用
 
-重新打开 Kimi Code 会话，然后试试：
+把这个 skill 给你的 agent，然后试试：
 
 ```text
 用 2b-style 评论这条帖子
