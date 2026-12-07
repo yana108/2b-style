@@ -9,10 +9,10 @@
 ## 安装
 
 ```bash
-git clone https://github.com/yana108/2b-style-public.git ~/.agents/skills/2b-style
+git clone https://github.com/yana108/2b-style.git ~/.agents/skills/2b-style
 ```
 
-也可以从 [Releases](https://github.com/yana108/2b-style-public/releases) 下载 ZIP，解压后将 `2b-style` 文件夹放入 `~/.agents/skills/`。
+也可以从 [Releases](https://github.com/yana108/2b-style/releases) 下载 ZIP，解压后将 `2b-style` 文件夹放入 `~/.agents/skills/`。
 
 ## 使用
 
